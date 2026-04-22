@@ -1,0 +1,21 @@
+======= LOST & FOUND ITEMS =======
+
+----- LOST ITEMS -----
+[ID 1] bottle | Status: LOST | Reported by: sai vignan (6303426558) | Date: 14-10-2025 23:18:49 | Place: hostle
+[ID 3] wallet | Status: LOST | Reported by: sai vignan (6303426558) | Date: 14-10-2025 23:39:10 | Place: canteen
+[ID 4] handbag | Status: LOST | Reported by: shradha (1233214567) | Date: 14-10-2025 23:46:24 | Place: mall
+[ID 6] wallet | Status: LOST | Reported by: rohit (9898767654) | Date: 15-10-2025 00:04:16 | Place: canteen
+[ID 8] phone | Status: LOST | Reported by: raashi (0987654321) | Date: 15-10-2025 00:19:17 | Place: theater
+[ID 9] bag | Status: LOST | Reported by: sakshi (6756453423) | Date: 15-10-2025 00:21:24 | Place: school
+
+----- FOUND ITEMS -----
+[ID 7] wallet | Status: FOUND | Reported by: rohit (9898767654) | Date: 15-10-2025 00:05:34 | Place: (hidden until verification)
+[ID 12] phone | Status: FOUND | Reported by: raashi (0987654321) | Date: 15-10-2025 00:26:56 | Place: (hidden until verification)
+
+----- RETURNED ITEMS -----
+[ID 2] bottle | Status: RETURNED | Reported by: saketh (7670971870) | Date: 14-10-2025 23:36:02 | Place: hostel
+[ID 5] bottle | Status: RETURNED | Reported by: saketh (7670971870) | Date: 14-10-2025 23:55:23 | Place: hostel
+[ID 10] adapter | Status: RETURNED | Reported by: chiru (1221322343) | Date: 15-10-2025 00:23:37 | Place: college
+[ID 11] adapter | Status: RETURNED | Reported by: chiru (1221322343) | Date: 15-10-2025 00:24:42 | Place: class v211
+
+======= END OF LIST =======

@@ -1,0 +1,27 @@
+{
+  "users": [
+    {"username":"admin","phone":"0000000000","admin":true},
+    {"username":"Dev","phone":"7416955473","admin":false},
+    {"username":"likith_148","phone":"8888888888","admin":false},
+    {"username":"Bob_jr","phone":"9999999999","admin":false},
+    {"username":"rakshith","phone":"4561237890","admin":false}
+  ],
+  "items": [
+    {
+      "id": 1,
+      "title": "Boult AirBass Pods",
+      "status": "LOST",
+      "owner": "likith_148",
+      "ownerPhone": "8888888888",
+      "createdAt": "2025-11-17 21:50:39",
+      "revealed": false,
+      "claimAttempts": 0,
+      "place": "Library",
+      "features": [
+        "Black",
+        "Medium",
+        "With a blue case"
+      ]
+    }
+  ]
+}
